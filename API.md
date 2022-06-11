@@ -1,3 +1,15 @@
+# Error
+
+direction: server -> player
+
+data:
+```
+{
+  code: string
+  message: string
+}
+```
+
 # Lobby
 
 ## Create Game
@@ -6,9 +18,14 @@
 
 direction: player -> server
 
-data: empty
+data:
+```
+{
+  nickname: string
+}
+```
 
-Create new game lobby. Set player as lobby master. Send creator _gameCreated_ message.
+Create new game lobby. Set player as lobby master. Send creator _gameCreated_ message or error.
 
 ### gameCreated
 
