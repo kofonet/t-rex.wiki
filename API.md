@@ -27,6 +27,13 @@ data:
 
 Create new game lobby. Set player as lobby master. Send creator _gameCreated_ message or error.
 
+posible error codes:
+
+* nicknameMissing
+* nicknameTooLong
+* nicknameInvalid
+* nicknameIsTaken
+
 ### gameCreated
 
 direction: server -> player
