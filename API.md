@@ -42,8 +42,7 @@ data:
 ```
 {
   gameId: string,
-  playerId: string,
-  nickname: string
+  playerId: string
 }
 ```
 
@@ -55,7 +54,13 @@ Show created lobby.
 
 direction: player -> server
 
-data: `string (gameId)`
+data:
+```
+{
+  gameId: string,
+  nickname: string
+}
+```
 
 Join player to given lobby. Send _joined_ message to player, send _playerJoined_ message to others.
 
