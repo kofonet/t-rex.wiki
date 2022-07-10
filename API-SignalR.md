@@ -104,7 +104,7 @@ data:
 }
 ```
 
-### GameEnd
+### GameEnded
 
 direction: server -> player
 
