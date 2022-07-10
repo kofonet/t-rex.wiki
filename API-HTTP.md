@@ -7,14 +7,15 @@
 In
 ```
 {
-  "playerName": string
+  "nickname": string
 }
 ```
 
 Out
 ```
 {
-  "lobbyId": string
+  "lobbyId": string,
+  "playerId": string
 }
 ```
 
@@ -22,20 +23,47 @@ Creates new lobby, sets you as a master.
 
 Username should be "\w{3,15}"
 
-Returns lobby id.
+Returns lobbyId, your playerId
 
 ### Join
 
 In
 ```
 {
-  "playerName": string,
+  "nickname": string,
   "lobbyId": string
 }
 ```
 
 Out
 ```
+{
+  "playerId": string,
+  "players": [{
+    "nickname": string,
+    "isMaster": bool
+  }]
+}
 ```
 
 Join to existing lobby.
+
+## Hall of Fame
+
+### GetTop
+
+In
+```
+count: number (default 5)
+```
+Out
+```
+[{
+  "id": string,
+  "nickname": string,
+  "score": number,
+  "createdAt": string
+}]
+```
+
+Get top score of all time!
