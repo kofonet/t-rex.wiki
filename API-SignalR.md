@@ -92,7 +92,7 @@ data:
     string: {
       x: int,
       y: int,
-      alive: bool
+      score: number
     }
   },
   obstaclePositions: [{
@@ -100,8 +100,7 @@ data:
     x: int,
     y: int,
   }],
-  speed: number,
-  score: number
+  speed: number
 }
 ```
 
