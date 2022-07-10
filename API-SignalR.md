@@ -100,7 +100,8 @@ data:
     x: int,
     y: int,
   }],
-  speed: int
+  speed: number,
+  score: number
 }
 ```
 
