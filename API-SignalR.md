@@ -12,7 +12,9 @@ data:
 }
 ```
 
-## JoinGame
+## Lobby
+
+### JoinGame
 
 direction: player -> server
 
@@ -23,7 +25,7 @@ data:
 }
 ```
 
-## PlayerJoined
+### PlayerJoined
 
 direction: server -> player
 
@@ -34,19 +36,38 @@ data:
 }
 ```
 
-## StartGame
+### LeaveGame
 
 direction: player -> server
 
 data: empty
 
-## GameStarted
+### PlayerLeft
+
+direction: server -> player
+
+data:
+```
+{
+  nickname: string
+}
+```
+
+### StartGame
+
+direction: player -> server
+
+data: empty
+
+### GameStarted
 
 direction: server -> player
 
 data: empty
 
-## KeyPressed
+## Game
+
+### KeyPressed
 
 direction: player -> server
 
@@ -60,7 +81,7 @@ data:
 }
 ```
 
-## Tick
+### Tick
 
 direction: server -> player
 
@@ -82,3 +103,9 @@ data:
   speed: int
 }
 ```
+
+### GameEnd
+
+direction: server -> player
+
+data: empty
