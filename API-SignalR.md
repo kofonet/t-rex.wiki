@@ -37,7 +37,20 @@ data:
   playerId: string,
   nickname: string
 }
+``` 
+
+### KickPlayer
+
+direction: player -> server
+
+data:
 ```
+{
+  playerId: string
+}
+```
+
+Only master is allowed.
 
 ### LeaveGame
 
