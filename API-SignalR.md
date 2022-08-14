@@ -25,6 +25,8 @@ data:
 }
 ```
 
+Linking playerId with signalR connection. Should be called right after opening connection.
+
 ### PlayerJoined
 
 direction: server -> player
@@ -32,6 +34,7 @@ direction: server -> player
 data:
 ```
 {
+  playerId: string,
   nickname: string
 }
 ```
@@ -49,7 +52,7 @@ direction: server -> player
 data:
 ```
 {
-  nickname: string
+  playerId: string
 }
 ```
 
@@ -89,7 +92,7 @@ data:
 ```
 {
   playerPositions: {
-    string: {
+    [playerId]: {
       x: int,
       y: int,
       score: number
