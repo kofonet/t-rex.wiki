@@ -39,10 +39,12 @@ Out
 ```
 {
   "playerId": string,
-  "players": [{
-    "nickname": string,
-    "isMaster": bool
-  }]
+  "players": {
+    [playerId]: {
+      "nickname": string,
+      "isMaster": bool
+    }
+  }
 }
 ```
 
